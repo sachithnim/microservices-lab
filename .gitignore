@@ -1,0 +1,10 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+/api-gateway/target/
+/item-service/target/
+/order-service/target/
+/payment-service/target/
+.DS_Store
+.idea/
+.vscode/
+*.log
