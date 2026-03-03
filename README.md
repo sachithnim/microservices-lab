@@ -68,3 +68,7 @@ Each service can be run standalone with Maven:
 cd <service-directory>
 ./mvnw spring-boot:run
 ```
+
+## Testing
+
+A Postman collection is included in the root directory: `Microservices Lab.postman_collection.json`. You can import this into Postman to test the various microservice endpoints through the API Gateway.
